@@ -31,6 +31,7 @@ import numpy as np
 
 # --- 2. CONFIGURAÇÕES E CARREGAMENTO DE DADOS ---
 app = dash.Dash(__name__, external_stylesheets=[dbc.themes.CYBORG, dbc.icons.FONT_AWESOME], suppress_callback_exceptions=True)
+server = app.server # LINHA ADICIONADA PARA DEPLOY
 app.title = "Niobium Strategic Intelligence"
 mapbox_access_token = "pk.eyJ1IjoiYW5pZWxsb2hlcm9uIiwiYSI6ImNtZmZnY3NyODA2a2wyam90Zzc4azJqMGUifQ.g2xobEKV_qdA9OLQ7i1bQQ"
 px.set_mapbox_access_token(mapbox_access_token)
