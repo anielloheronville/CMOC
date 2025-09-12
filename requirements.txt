@@ -74,6 +74,7 @@ googleapis-common-protos==1.70.0
 greenlet==3.2.4
 grpcio==1.74.0
 grpcio-status==1.71.2
+gunicorn
 h11==0.16.0
 h5py==3.14.0
 holidays==0.77
